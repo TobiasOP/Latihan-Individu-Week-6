@@ -1,0 +1,46 @@
+body{
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  font-family: 'Poppins', sans-serif;
+}
+
+.card{
+  border-radius: 20px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+}
+
+#formTitle{
+  font-weight: 600;
+  color: #333;
+}
+
+.btn-primary{
+  background-color: #5563DE;
+  border: none;
+}
+
+.btn-primary:hover{
+  background-color: #4652c6;
+}
+
+.btn-success{
+  background-color: #2ecc71;
+  border: none;
+}
+
+.btn-success:hover{
+  background-color: #27ae60;
+}
+
+.password-toggle{
+  cursor: pointer;
+}
+
+.password-toggle:focus{
+  box-shadow: none;
+  outline: none;
+}
